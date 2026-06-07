@@ -28,6 +28,5 @@ python data_analysis.py
 
 ## Files
 
-- data_analysis.py
+- data_analysis.ipynb
 - sales_data.csv
-- sales_chart.png
